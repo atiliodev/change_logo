@@ -1,0 +1,5 @@
+debug=0
+log=0
+resolution=1366x768
+image=n=1,path=\EFI\HackBGRT\splash.bmp
+boot=\EFI\Microsoft\Boot\bootmgfw-original.efi
